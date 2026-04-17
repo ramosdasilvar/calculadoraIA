@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora IA</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <div class="calculator-container">
+      <div class="calculator-header">Calculadora</div>
+
+      <div class="display" id="display">0</div>
+
+      <div class="button-grid">
+        <!-- Linha 1 -->
+        <button id="btn-clear">CEL</button>
+        <button id="btn-delete">←</button>
+        <button id="btn-percent">%</button>
+        <button id="btn-toggle-sign">+/-</button>
+
+        <!-- Linha 2 -->
+        <button class="btn-number">7</button>
+        <button class="btn-number">8</button>
+        <button class="btn-number">9</button>
+        <button class="btn-operation" data-operation="/">÷</button>
+
+        <!-- Linha 3 -->
+        <button class="btn-number">4</button>
+        <button class="btn-number">5</button>
+        <button class="btn-number">6</button>
+        <button class="btn-operation" data-operation="*">×</button>
+
+        <!-- Linha 4 -->
+        <button class="btn-number">1</button>
+        <button class="btn-number">2</button>
+        <button class="btn-number">3</button>
+        <button class="btn-operation" data-operation="-">−</button>
+
+        <!-- Linha 5 -->
+        <button class="btn-number" style="grid-column: span 2">0</button>
+        <button id="btn-decimal">.</button>
+        <button class="btn-operation" data-operation="+">+</button>
+
+        <!-- Linha 6 -->
+        <button id="btn-equal" style="grid-column: span 4">=</button>
+      </div>
+    </div>
+
+    <script src="dist/app.js"></script>
+  </body>
+</html>
